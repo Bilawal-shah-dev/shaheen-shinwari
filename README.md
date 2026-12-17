@@ -15,7 +15,6 @@ and send the order straight to the restaurant on **WhatsApp**. No backend, no da
 - 🛒 Cart saved on the device, floating cart bar on mobile, split-the-bill
 - 🚚 Checkout for **Delivery, Pickup and Dine-in**, each with its own WhatsApp number and its own details
 - ↻ "Order again" and saved customer details (stored only in the visitor's browser)
-- 📱 Table QR links (`?type=dinein&table=5`) and dish share links
 - 🟢 Open / Closed badge and an announcement bar
 - 📅 Table booking and party / bulk enquiry forms → WhatsApp
 - 🍽 "What should I eat?" combo suggestions based on group size and budget
